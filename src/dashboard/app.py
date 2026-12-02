@@ -3,11 +3,16 @@ import plotly.graph_objects as go
 import sqlite3
 import json
 from pathlib import Path
-from src.database.db_manager import DatabaseManager
-
 import streamlit as st
 import pandas as pd
 import plotly.express as px
+import sys
+from pathlib import Path
+
+ROOT_DIR = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT_DIR))
+
+from src.database.db_manager import DatabaseManager
 
 def load_database_data():
 

@@ -4,8 +4,12 @@ import chromadb
 import json
 import os
 
-DB_PATH = "data/drone_security.db"
-VECTOR_PATH = "data/chroma_db"
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parents[2]
+
+DB_PATH = BASE_DIR / "data" / "drone_security.db"
+VECTOR_PATH = BASE_DIR / "data" / "chroma_db"
 
 # Initialize ChromaDB
 client = chromadb.PersistentClient(path=VECTOR_PATH)

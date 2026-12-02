@@ -689,6 +689,87 @@ if st.button("Generate Security Summary"):
 
         st.error(f"AI analysis failed: {e}")
 
+# ==========================================
+# AI SECURITY ANALYST CHAT
+# ==========================================
+
+st.divider()
+
+st.subheader("🤖 AI SECURITY ANALYST")
+st.caption(
+    "Ask questions about drone activity, security alerts, "
+    "suspicious incidents and threat patterns."
+)
+
+# Load the agent only once
+@st.cache_resource
+def get_security_agent():
+    from src.agent.security_agent import ask_agent
+    return ask_agent
+
+
+# Initialize conversation history
+if "security_chat_history" not in st.session_state:
+    st.session_state.security_chat_history = []
+
+# Display previous conversation
+for message in st.session_state.security_chat_history:
+
+    with st.chat_message(message["role"]):
+        st.markdown(message["content"])
+
+
+# Chat input
+user_query = st.chat_input(
+    "Ask your AI security analyst..."
+)
+
+if user_query:
+
+    # Display user message
+    st.session_state.security_chat_history.append({
+        "role": "user",
+        "content": user_query
+    })
+
+    with st.chat_message("user"):
+        st.markdown(user_query)
+
+    # Generate AI response
+    with st.chat_message("assistant"):
+
+        with st.spinner("Analyzing security intelligence..."):
+
+            try:
+                agent = get_security_agent()
+                answer = agent(user_query)
+
+                if not isinstance(answer, str):
+                    answer = str(answer)
+
+                st.markdown(answer)
+
+            except Exception as e:
+
+                answer = (
+                    f"Unable to process security query: {str(e)}"
+                )
+
+                st.error(answer)
+
+    # Save response
+    st.session_state.security_chat_history.append({
+        "role": "assistant",
+        "content": answer
+    })
+
+
+# Clear conversation
+if st.button("🗑️ Clear Chat"):
+    st.session_state.security_chat_history = []
+    st.rerun()
+
+
 
 # ==========================================
 # FOOTER

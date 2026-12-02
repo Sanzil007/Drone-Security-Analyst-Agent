@@ -3,7 +3,6 @@ import json
 from pathlib import Path
 from datetime import datetime, timezone
 
-from matplotlib.pylab import record
 
 BASE_DIR = Path(__file__).resolve().parents[2]
 DB_PATH = BASE_DIR / "data" / "drone_security.db"

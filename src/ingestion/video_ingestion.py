@@ -25,6 +25,13 @@ def ingest_video(video_path, frame_interval=2):
 
     fps = cap.get(cv2.CAP_PROP_FPS)
     total_frames = int(cap.get(cv2.CAP_PROP_FRAME_COUNT))
+    if fps <= 0 or total_frames <= 0:
+        cap.release()
+        raise ValueError("Invalid video: FPS or frame count is zero.")
+
+    if frame_interval <= 0:
+        cap.release()
+        raise ValueError("Frame interval must be greater than zero.")
 
     duration = total_frames / fps if fps > 0 else 0
 

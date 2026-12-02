@@ -1,0 +1,274 @@
+{
+    "timestamp": "2026-12-01T18:37:46.565301+00:00",
+    "total_telemetry_records": 100,
+    "telemetry_alerts": 22,
+    "video_alerts": 0,
+    "total_alerts": 22,
+    "alert": true,
+    "alerts": [
+        {
+            "frame_id": "FRAME_0002",
+            "timestamp": "2026-12-01T00:10:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0003",
+            "timestamp": "2026-12-01T00:20:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0004",
+            "timestamp": "2026-12-01T00:30:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0005",
+            "timestamp": "2026-12-01T00:40:00",
+            "drone_id": "DRONE_001",
+            "zone": "backyard",
+            "object_type": "person",
+            "activity": "unauthorized_entry",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: unauthorized_entry"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0006",
+            "timestamp": "2026-12-01T00:50:00",
+            "drone_id": "DRONE_001",
+            "zone": "perimeter",
+            "object_type": "person",
+            "activity": "running",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: running"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0013",
+            "timestamp": "2026-12-01T02:00:00",
+            "drone_id": "DRONE_001",
+            "zone": "backyard",
+            "object_type": "person",
+            "activity": "unauthorized_entry",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: unauthorized_entry"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0019",
+            "timestamp": "2026-12-01T03:00:00",
+            "drone_id": "DRONE_001",
+            "zone": "garage",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0024",
+            "timestamp": "2026-12-01T03:50:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0025",
+            "timestamp": "2026-12-01T04:00:00",
+            "drone_id": "DRONE_001",
+            "zone": "backyard",
+            "object_type": "person",
+            "activity": "unauthorized_entry",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: unauthorized_entry"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0026",
+            "timestamp": "2026-12-01T04:10:00",
+            "drone_id": "DRONE_001",
+            "zone": "perimeter",
+            "object_type": "person",
+            "activity": "running",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: running"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0039",
+            "timestamp": "2026-12-01T06:20:00",
+            "drone_id": "DRONE_001",
+            "zone": "garage",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0044",
+            "timestamp": "2026-12-01T07:10:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0045",
+            "timestamp": "2026-12-01T07:20:00",
+            "drone_id": "DRONE_001",
+            "zone": "backyard",
+            "object_type": "person",
+            "activity": "unauthorized_entry",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: unauthorized_entry"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0046",
+            "timestamp": "2026-12-01T07:30:00",
+            "drone_id": "DRONE_001",
+            "zone": "perimeter",
+            "object_type": "person",
+            "activity": "running",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: running"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0059",
+            "timestamp": "2026-12-01T09:40:00",
+            "drone_id": "DRONE_001",
+            "zone": "garage",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0064",
+            "timestamp": "2026-12-01T10:30:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0065",
+            "timestamp": "2026-12-01T10:40:00",
+            "drone_id": "DRONE_001",
+            "zone": "backyard",
+            "object_type": "person",
+            "activity": "unauthorized_entry",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: unauthorized_entry"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0066",
+            "timestamp": "2026-12-01T10:50:00",
+            "drone_id": "DRONE_001",
+            "zone": "perimeter",
+            "object_type": "person",
+            "activity": "running",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: running"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0079",
+            "timestamp": "2026-12-01T13:00:00",
+            "drone_id": "DRONE_001",
+            "zone": "garage",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0084",
+            "timestamp": "2026-12-01T13:50:00",
+            "drone_id": "DRONE_001",
+            "zone": "main_gate",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0086",
+            "timestamp": "2026-12-01T14:10:00",
+            "drone_id": "DRONE_001",
+            "zone": "perimeter",
+            "object_type": "person",
+            "activity": "running",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: running"
+            ]
+        },
+        {
+            "frame_id": "FRAME_0099",
+            "timestamp": "2026-12-01T16:20:00",
+            "drone_id": "DRONE_001",
+            "zone": "garage",
+            "object_type": "person",
+            "activity": "loitering",
+            "severity": "HIGH",
+            "reasons": [
+                "Suspicious activity: loitering"
+            ]
+        }
+    ]
+}

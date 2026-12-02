@@ -1,0 +1,101 @@
+{
+    "project": "Drone Security Analyst Agent",
+    "analysis_type": "YOLOv8 Video Detection",
+    "total_frames": 10,
+    "total_objects_detected": 1,
+    "frames": [
+        {
+            "frame_id": "truck",
+            "image": "data/images/normal/truck.jpg",
+            "timestamp": "2026-12-02T00:05:49.937543",
+            "total_objects": 1,
+            "detections": [
+                {
+                    "object": "truck",
+                    "class_id": 7,
+                    "confidence": 0.905,
+                    "bounding_box": {
+                        "x1": 194.01,
+                        "y1": 3053.29,
+                        "x2": 6430.08,
+                        "y2": 5970.66
+                    }
+                }
+            ],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00000",
+            "image": "data/images/normal/video_frame_00000.jpg",
+            "timestamp": "2026-12-02T00:05:49.994144",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00001",
+            "image": "data/images/normal/video_frame_00001.jpg",
+            "timestamp": "2026-12-02T00:05:50.044358",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00002",
+            "image": "data/images/normal/video_frame_00002.jpg",
+            "timestamp": "2026-12-02T00:05:50.092504",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00003",
+            "image": "data/images/normal/video_frame_00003.jpg",
+            "timestamp": "2026-12-02T00:05:50.140718",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00004",
+            "image": "data/images/normal/video_frame_00004.jpg",
+            "timestamp": "2026-12-02T00:05:50.189300",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00005",
+            "image": "data/images/normal/video_frame_00005.jpg",
+            "timestamp": "2026-12-02T00:05:50.237277",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00006",
+            "image": "data/images/normal/video_frame_00006.jpg",
+            "timestamp": "2026-12-02T00:05:50.285350",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00007",
+            "image": "data/images/normal/video_frame_00007.jpg",
+            "timestamp": "2026-12-02T00:05:50.333271",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        },
+        {
+            "frame_id": "video_frame_00008",
+            "image": "data/images/normal/video_frame_00008.jpg",
+            "timestamp": "2026-12-02T00:05:50.384074",
+            "total_objects": 0,
+            "detections": [],
+            "review_required": false
+        }
+    ],
+    "completed_at": "2026-12-02T00:05:50.384082"
+}

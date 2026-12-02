@@ -1,0 +1,14 @@
+{
+    "image": "data/images/normal/truck.jpg",
+    "timestamp": "2026-12-01T23:56:12.740252",
+    "caption": "a semi truck parked in a parking lot",
+    "total_objects": 1,
+    "detections": [
+        {
+            "object": "truck",
+            "confidence": 0.905
+        }
+    ],
+    "potentially_suspicious_objects": [],
+    "alert": false
+}

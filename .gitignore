@@ -1,0 +1,31 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# macOS
+.DS_Store
+
+# Testing
+.pytest_cache/
+
+# Vector database
+chroma_db/
+data/chroma_db/
+
+# SQLite databases
+*.db
+*.db-journal
+
+# Generated media
+data/images/
+data/videos/
+data/processed/
+
+# YOLO model weights (download separately)
+yolov8n.pt

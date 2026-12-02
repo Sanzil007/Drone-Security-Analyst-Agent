@@ -1,0 +1,15 @@
+numpy
+pandas
+opencv-python
+pillow
+torch
+torchvision
+transformers<5.0.0
+langchain
+langchain-ollama
+chromadb
+streamlit
+plotly
+pytest
+pytest-cov
+python-dotenv

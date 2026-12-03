@@ -13,3 +13,4 @@ plotly
 pytest
 pytest-cov
 python-dotenv
+streamlit-autorefresh

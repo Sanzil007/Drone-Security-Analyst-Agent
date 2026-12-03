@@ -1,4 +1,5 @@
 
+import os
 import json
 from pathlib import Path
 
@@ -24,7 +25,7 @@ BASE_DIR = Path(__file__).resolve().parents[2]
 SQLITE_PATH = BASE_DIR / "data" / "drone_security.db"
 VECTOR_PATH = BASE_DIR / "data" / "chroma_db"
 
-MODEL_NAME = "qwen3:4b"
+MODEL_NAME = os.getenv("OLLAMA_MODEL", "qwen3:4b")
 COLLECTION_NAME = "drone_security_events"
 
 SYSTEM_PROMPT = """
@@ -326,6 +327,10 @@ def detect_repeated_incidents() -> str:
 
 llm = ChatOllama(
     model=MODEL_NAME,
+    base_url=os.getenv(
+        "OLLAMA_BASE_URL",
+        "http://localhost:11434"
+    ),
     temperature=0
 )
 

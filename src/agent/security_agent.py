@@ -479,3 +479,4 @@ if __name__ == "__main__":
     finally:
         db.close()
         print("Closing Security Agent...")
+
